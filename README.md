@@ -6,7 +6,7 @@ A dark and light mode toggle switch built using **pure HTML and CSS without Java
 
 ## Live Demo
 
-View the live preview here: [Pure-CSS-Dark-Light-Toggle-button](https://code-excellence.github.io/Pure-CSS-Dark-Light-Toggle-button/)
+View the live preview here: [Pure-CSS-Dark-Light-Toggle-button](https://code-excellence-12.github.io/Pure-CSS-Dark-Light-Toggle-button/)
 
 ## Philosophy & Craft Vision
 
