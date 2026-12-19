@@ -1,4 +1,4 @@
-![Pure CSS Dark Light Toggle button Preview](./image/toggle-button.png)
+![Pure CSS Dark Light Toggle button Preview](image/toggle button.png)
 
 
 # Pure-CSS-Dark-Light-Toggle-button
