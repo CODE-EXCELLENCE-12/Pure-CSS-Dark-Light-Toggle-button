@@ -1,8 +1,5 @@
 # Pure-CSS-Dark-Light-Toggle-button
 
-![Pure CSS Dark Light Toggle button Preview](./image/toggle-button.png)
-
-
 A dark and light mode toggle switch built using **pure HTML and CSS without JavaScript**, created as a personal self-practice project to explore how far interactive UI states, smooth motion, and attractive styling can go using foundational web tools.
 
 ## Live Demo
